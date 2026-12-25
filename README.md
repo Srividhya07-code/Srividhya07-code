@@ -76,6 +76,8 @@ Classification model to predict whether a breast tumor is benign or malignant us
 Machine Learning model that predicts diabetes risk using patient health parameters.
  ### py code analyser
  Python AST static code bug & complexity analyzer with JSON reporting, Docker support, and optional LLM refactor suggestions.
+### Sensor-anamoly-detector
+Multi-sensor telemetry anomaly detection pipeline comparing Rolling Z-Score and Isolation Forest with pytest, Docker, and Matplotlib benchmarks.
 
 
 
