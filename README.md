@@ -1,6 +1,6 @@
 # Hi 👋, I'm Navudu Shanmukha Srividhya
 
-### 🎓 B.Tech Computer Science & Engineering Student
+### 🎓 B.Tech Computer Science & Engineering Student 
 
 **Andhra University College of Engineering for Women**
 📍 Andhra Pradesh, India
